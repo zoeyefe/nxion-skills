@@ -1,86 +1,126 @@
 # NXION Skills
 
-Reusable Agent Skills for NXION website design and frontend implementation.
+A reusable creative-development skill system for Codex, Claude Code, Cursor, and other Agent Skills-compatible coding agents.
 
-## Included skills
-
-### `nxion-web-design`
-Design direction, brand fit, typography, spacing, responsive behavior, motion, conversion hierarchy, and anti-template quality.
-
-### `nxion-component-sources`
-Component selection rules for 21st.dev, React Bits, Aceternity UI, Magic UI, and shadcn/ui.
+## Skills
 
 ### `nxion-project-builder`
-End-to-end website orchestrator. Use this for full client projects. It applies the design and component rules while inspecting, implementing, and reviewing the project.
+Main orchestrator for complete client websites and redesigns.
 
-## Install
+### `nxion-creative-director`
+Generates client-specific concepts, visual metaphors, narratives, hero ideas, and experience directions before implementation.
 
-Install globally to all detected/supported agents:
+### `nxion-web-design`
+Art direction, typography, layout, color, responsive design, conversion hierarchy, and anti-template rules.
+
+### `nxion-component-sources`
+Intelligent component selection from 21st.dev, React Bits, Aceternity UI, Magic UI, and shadcn/ui.
+
+### `nxion-motion-director`
+GSAP/ScrollTrigger, smooth scrolling, kinetic typography, pinned storytelling, timeline choreography, and reduced-motion strategy.
+
+### `nxion-webgpu-3d`
+WebGPU-first 3D using Three.js/R3F/TSL with WebGL and lightweight fallbacks, GPU compute/particles, optimized GLTF assets, and device-aware performance tiers.
+
+### `nxion-awwwards-reviewer`
+Strict final quality gate for originality, art direction, motion, 3D, UX, accessibility, performance, mobile, and conversion clarity.
+
+## Pipeline
+
+```text
+nxion-project-builder
+        |
+        +-- nxion-creative-director
+        +-- nxion-web-design
+        +-- nxion-component-sources
+        +-- nxion-motion-director
+        +-- nxion-webgpu-3d
+        +-- nxion-awwwards-reviewer
+```
+
+The system is concept-driven, not component-driven. Motion and 3D are optional tools, not mandatory decoration.
+
+## Install globally
 
 ```bash
 npx skills add zoeyefe/nxion-skills --all -g -y
 ```
 
-Codex + Claude Code only:
+## Codex + Claude Code only
 
 ```bash
 npx skills add zoeyefe/nxion-skills -g -a codex -a claude-code -s '*' -y
 ```
 
-Project-local installation (run inside a project and omit `-g`):
+## Project-local install
+
+Run inside the project and omit `-g`:
 
 ```bash
 npx skills add zoeyefe/nxion-skills -a codex -a claude-code -s '*' -y
 ```
 
-See available skills before installing:
-
-```bash
-npx skills add zoeyefe/nxion-skills --list
-```
-
-Update installed skills:
+## Update
 
 ```bash
 npx skills update
 ```
 
-## Recommended usage
+## Recommended prompts
 
-For a complete website:
-
-```text
-Use nxion-project-builder. Redesign this project into a premium, production-ready website. Preserve working functionality and existing brand assets.
-```
-
-For a design-only task:
+Complete premium redesign:
 
 ```text
-Use nxion-web-design to define and implement the visual direction for this page.
+Use nxion-project-builder. Redesign this project into a distinctive, production-ready premium website. Start from a client-specific creative concept, preserve working functionality, and use motion/3D only where they strengthen the concept.
 ```
 
-For component selection:
+Experimental / showcase build:
 
 ```text
-Use nxion-component-sources and choose the most appropriate component approach for this section.
+Use nxion-project-builder and aim for showcase-ready creative quality. Develop a strong concept first, create intentional scroll choreography, use WebGPU-first 3D only when meaningful, provide graceful fallbacks, and run nxion-awwwards-reviewer before finishing.
 ```
 
-## Repository structure
+Concept exploration only:
 
 ```text
-nxion-skills/
-└── skills/
-    ├── nxion-web-design/
-    │   └── SKILL.md
-    ├── nxion-component-sources/
-    │   └── SKILL.md
-    └── nxion-project-builder/
-        └── SKILL.md
+Use nxion-creative-director. Give me three materially different web experience concepts for this brand before any coding.
 ```
 
-## Notes
+## Approved component ecosystem
 
-- Keep `skills/` as the single source of truth.
-- Do not maintain separate Claude/Codex copies manually.
-- Re-run the install/update command when this repository changes.
-- Review third-party component licenses and source code before using them in commercial client work.
+- 21st.dev
+- React Bits
+- Aceternity UI
+- Magic UI
+- shadcn/ui
+
+## 3D / motion ecosystem
+
+Typical tools include:
+- Three.js / WebGPURenderer
+- React Three Fiber
+- Drei
+- TSL / WGSL where justified
+- GLTF / GLB
+- Draco / Meshopt / KTX2
+- GSAP
+- ScrollTrigger
+- Lenis when useful
+
+Exact dependencies should be chosen per project rather than installed blindly.
+
+## Principles
+
+- Brand-specific concept before effects
+- WebGPU as progressive enhancement
+- WebGL / 2D / video fallback where needed
+- Mobile treated as a separate composition
+- `prefers-reduced-motion` respected
+- Real business content remains accessible outside canvas
+- No component-library showcase aesthetic
+- No generic AI landing-page clichés
+- Performance and accessibility are quality gates, not afterthoughts
+
+## Version
+
+Current major version: **2.0.0**
