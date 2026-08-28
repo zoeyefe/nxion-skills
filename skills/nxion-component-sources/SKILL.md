@@ -1,59 +1,69 @@
 ---
 name: nxion-component-sources
-description: Select and adapt frontend components from the NXION-approved ecosystem: 21st.dev, React Bits, Aceternity UI, Magic UI, and shadcn/ui. Use when a web project needs sections, interactive effects, functional UI, motion, or reusable components without creating a mismatched component showcase.
+description: NXION V3 component-selection discipline for 21st.dev, React Bits, Aceternity UI, Magic UI and shadcn/ui. Use only after the Divergence Contract and section compositions exist. Components are implementation raw material and must never determine the site's information architecture, visual identity, or repeated template fingerprint.
 ---
 
-# NXION Component Sources
+# NXION Component Sources V3
 
-Use approved component libraries intelligently. Do not browse or import components randomly.
+**Composition before component.**
 
-## Approved sources and roles
+Do not browse libraries to discover what the page should look like. First decide the business/user job, information form and desired composition.
+
+## Approved sources
 
 ### 21st.dev
-Primary source for complete marketing sections and composition ideas: heroes, navigation, CTA sections, features/services, testimonials, pricing, cards, and landing-page blocks.
+Use as implementation/reference material for marketing sections after the section composition is already defined.
 
 ### React Bits
-Primary source for expressive enhancement: text animation, background effects, hover behavior, cursor interactions, reveal effects, decorative motion, and interactive details. It should enhance a composition rather than define every section.
+Use for targeted expressive enhancement: text, background, hover, cursor or reveal behavior. Do not let its demos define the whole page language.
 
 ### Aceternity UI
-Use selectively for premium heroes, bento treatments, spotlight, parallax, advanced cards, 3D interactions, and high-impact effects. One memorable effect is usually stronger than five.
+Use selectively for high-impact interactions or surfaces. Avoid recognizable copy-paste spotlight/bento/card aesthetics.
 
 ### Magic UI
-Use for focused motion and visual storytelling such as marquee, animated beams, particles, grids, number animation, text reveal, and supporting micro-interaction.
+Use for focused motion/visual storytelling when it fits the motion grammar.
 
 ### shadcn/ui
-Preferred foundation for functional UI such as buttons, forms, inputs, select, dialog, sheet, tabs, accordion, dropdown, toast, and navigation primitives.
+Preferred functional primitive base for forms, inputs, dialogs, sheets, tabs, menus, accordions and similar controls.
 
-## Selection hierarchy
+## Mandatory pre-import questions
 
-Functional controls: existing project component → shadcn/ui → custom implementation.
+For every candidate component answer:
+1. What visitor/business job does this section perform?
+2. What is the composition without any library component?
+3. Why is importing better than building the required composition directly?
+4. What library fingerprint must be removed?
+5. How will it behave on mobile and reduced motion?
 
-Full marketing sections: existing project section → 21st.dev → custom implementation → Aceternity when stronger visual impact is justified.
+If question 2 has no answer, stop: the component is designing the site for you.
 
-Animation/decorative interaction: CSS/native capability → React Bits → Magic UI → Aceternity for specialized high-impact effects.
+## Adaptation requirement
 
-Always prefer the simplest implementation that achieves the intended result.
+Change relevant typography, spacing, radius, border, shadow, colors, content, iconography, media ratio, motion timing, responsive behavior and internal layout.
 
-## Component decision process
+You may deconstruct a component and keep only a primitive/effect.
 
-For each section: identify its business/user purpose; decide whether a library component is needed; reuse local components first; choose one source; inspect dependencies/framework assumptions; adapt it into the project's design system; remove demo content and unnecessary features; verify desktop/mobile; check accessibility/performance; confirm it belongs visually to the page.
+Never leave demo copy, placeholder data, default gradients or recognizable demo styling.
 
-## Never copy unchanged
+## Repetition control
 
-Adapt third-party components where relevant: content, colors, typography, spacing, radius, borders, shadows, iconography, container width, motion timing, responsive behavior, accessibility, and theme handling. Never leave demo branding, placeholder copy, arbitrary gradients, or default library styling.
+Do not use the same source/component family for every section.
+Do not repeat the same card shell merely because implementation is easy.
+Do not convert every piece of information into a bento tile.
+Do not stack multiple “wow” components in one viewport.
 
 ## Dependency discipline
 
-Before adding a package, check whether an equivalent already exists and whether CSS can solve the problem. Avoid multiple animation libraries for trivial effects, package duplication, or rewriting package configuration merely to accommodate decoration. Preserve the project's package manager.
+Reuse local components first. Prefer CSS/native APIs for simple behavior. Preserve the project's package manager. Avoid duplicate animation/UI libraries.
 
-## Design intensity mapping
+## Decision hierarchy
 
-SUBTLE: prefer existing UI, shadcn, and 21st.dev; React Bits only lightly; Aceternity/Magic UI rarely.
+Functional control: existing → shadcn → custom.
 
-MODERN: favor 21st.dev + React Bits + shadcn with selective Aceternity/Magic UI.
+Marketing composition: custom/local composition first → search 21st.dev for implementation material → selectively borrow/deconstruct from other sources.
 
-WOW: all approved sources are available, but each effect still needs a clear visual job and heavy effects should not stack in one viewport.
+Decorative/motion behavior: CSS/native → React Bits/Magic UI → Aceternity only when justified.
 
-## Source usage principle
+## Final test
 
-Search libraries because a design need exists, not because a component looks impressive. If no approved component fits cleanly, build the section custom. A simple custom solution is preferable to a mismatched imported component.
+If a knowledgeable developer can immediately name the source demo from the final section, adaptation is incomplete.

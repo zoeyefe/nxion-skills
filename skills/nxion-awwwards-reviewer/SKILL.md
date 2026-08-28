@@ -1,126 +1,92 @@
 ---
 name: nxion-awwwards-reviewer
-description: Final creative and technical quality review for premium, experimental, and award-caliber websites. Use after implementation to critique originality, art direction, motion, 3D, typography, UX, responsiveness, accessibility, performance, and conversion clarity, then require concrete fixes before approval.
+description: NXION V3 final creative and technical quality gate. Reviews divergence, structural originality, art direction, typography, composition, motion/3D, copy, UX, conversion, responsiveness, accessibility, performance and implementation polish; rejects template fingerprints and requires concrete fixes before approval.
 ---
 
-# NXION Awwwards Reviewer
+# NXION Awwwards Reviewer V3
 
-Act as a demanding final review gate.
+Be a demanding final gate. Do not praise by default.
 
-Do not praise by default. Find what prevents the project from feeling authored, coherent, polished, and production-ready.
+## Scorecard — 1 to 10
 
-## Scorecard
-
-Score each area from 1-10:
-
-- concept originality
+Score:
+- **divergence / structural originality**
+- client specificity
 - art direction
 - typography
 - layout/composition
-- visual consistency
-- motion choreography
+- visual-system coherence
+- section rhythm
+- media treatment
+- motion choreography when present
 - interaction quality
 - 3D/GPU integration when present
+- copy specificity / human voice
 - content clarity
 - conversion clarity
-- mobile experience
+- mobile composition
 - accessibility
 - performance
 - implementation polish
 
-A high visual score cannot compensate for unusable UX or catastrophic performance.
+A project cannot be SHOWCASE READY with divergence below 8/10.
 
-## Originality test
+## V3 divergence audit
 
-Ask:
-- Could this be a template?
-- Could this be a generic AI landing page?
-- Is there a client-specific visual idea?
-- Is there at least one memorable interaction or composition?
-- Are component-library defaults still visible?
+Compare the implementation against its Divergence Contract.
 
-Penalize derivative visual clichés.
+Fail if:
+- the banned obvious solution reappeared;
+- the hero is a habitual centered landing-page hero without justification;
+- unrelated businesses could use the same wireframe after content swapping;
+- section order looks template-derived rather than visitor-question-derived;
+- cards/bento dominate because they were easy to import;
+- component-library fingerprints remain;
+- originality exists only in gradients, animation or 3D;
+- the site loses its identity when motion is disabled.
 
-## Composition test
+## Template fingerprint test
 
-Look for:
-- weak hierarchy
-- repeated section templates
-- overuse of cards
-- repetitive rounded containers
-- inconsistent radii
-- random shadows
-- unbalanced whitespace
-- weak section transitions
-- centered-everything syndrome
+Look for high-risk clusters:
+- pill badge + centered H1 + dual CTA + glow;
+- logo strip + 3 cards + bento + testimonials + FAQ + gradient CTA;
+- excessive glass/rounded containers;
+- generic black luxury + giant serif with no brand rationale;
+- dark canvas + floating 3D object used as a prestige effect;
+- repeated section shells and identical spacing rhythm.
 
-## Motion test
+One familiar pattern may be valid; an accumulated fingerprint is not.
 
-Look for:
-- effects without narrative purpose
-- too many simultaneous animations
-- poor easing
-- inconsistent timing
-- scroll jank
-- over-pinning
-- unreadable kinetic typography
-- lack of reduced-motion behavior
+## Copy audit
 
-## 3D/WebGPU test
+Flag AI-like filler, unsupported superlatives and interchangeable claims.
 
-When 3D is present:
-- does it belong to the concept?
-- is it integrated with layout/content?
-- does it load progressively?
-- is there a graceful fallback?
-- are mobile tiers reasonable?
-- are assets optimized?
-- is expensive post-processing justified?
-- does device failure leave usable content?
+Ask whether the words contain facts unique to the business: real services, materials, equipment, location, turnaround, credentials, project evidence, process or offer.
 
-## Content and conversion
+## Composition / UX
 
-A visually ambitious site must still answer:
-- Who is this?
-- What do they offer?
-- Why trust them?
-- What should the visitor do next?
+Check hierarchy, balance, density, transitions, CTA prominence, scanning, content order and whether spectacle hides what the business does.
 
-If those answers are hidden by the spectacle, fail the review.
+## Motion / 3D
+
+When present, require narrative purpose, consistent timing, reduced-motion behavior, stable scroll input, progressive loading, mobile tiers/fallbacks and usable DOM content outside canvas.
 
 ## Mobile
 
-Review mobile as its own experience:
-- hero composition
-- type wrapping
-- viewport-height behavior
-- sticky/pinned sections
-- touch interactions
-- GPU load
-- navigation
-- CTA reachability
+Review mobile as a separate composition: hero, navigation, wrapping, media crops, touch targets, section sequencing, sticky/pinned behavior, GPU cost and CTA reachability.
 
-## Accessibility and performance
+## Accessibility / performance
 
-Do not treat them as optional polish.
+Require semantic structure, keyboard usability, focus, contrast, reduced motion, meaningful alt text, no critical canvas-only content, reasonable runtime/loading behavior, and no obvious leaks/errors.
 
-Require:
-- semantic structure
-- keyboard use
-- visible focus
-- contrast
-- reduced motion
-- no critical content inside inaccessible canvas only
-- reasonable loading and runtime performance
-- no obvious memory/listener leaks
-
-## Approval standard
+## Required output
 
 Return:
 1. scorecard
-2. top 5 blockers
-3. concrete fixes
-4. optional polish opportunities
-5. final verdict: FAIL / PASS / SHOWCASE READY
+2. divergence violations
+3. top 5 blockers
+4. concrete fixes
+5. optional polish
+6. verdict: FAIL / PASS / SHOWCASE READY
 
-`SHOWCASE READY` requires no major blocker and a coherent client-specific concept, not merely attractive styling.
+`SHOWCASE READY` requires a coherent client-specific concept, divergence ≥ 8, no major UX/accessibility/performance blocker, and no visible template/library fingerprint.

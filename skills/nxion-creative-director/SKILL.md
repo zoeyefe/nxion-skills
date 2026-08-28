@@ -1,97 +1,93 @@
 ---
 name: nxion-creative-director
-description: Concept and art direction for distinctive, award-caliber web experiences. Use before major redesigns or high-impact launches to generate and evaluate original creative concepts, narrative systems, visual metaphors, interaction ideas, and section choreography grounded in the client brand and business goal.
+description: NXION V3 concept and art-direction system for distinctive web experiences. Use after the divergence gate to generate materially different brand-rooted concepts, narrative systems, hero topologies, visual metaphors, interaction languages, and section choreography without collapsing into generic premium-site archetypes.
 ---
 
-# NXION Creative Director
+# NXION Creative Director V3
 
-Think like a creative director before thinking like a frontend developer.
+Think like a creative director after the divergence space has been defined.
 
-The goal is to create a memorable concept that can organize the entire experience, not to collect effects.
+## Input requirement
 
-## Start with the brand truth
+Read or establish the Divergence Contract first. Do not concept from a blank “premium website” prompt.
+
+## Start with brand truth
 
 Extract:
-- what the company actually does
-- what makes it credible or distinctive
-- what visitors should feel
-- what visitors should understand in the first 5 seconds
-- the primary conversion goal
-- tangible visual material: products, processes, spaces, people, textures, diagrams, data, machinery, architecture, packaging, etc.
+- what the company actually does;
+- what is unusual/credible/tangible about its work;
+- what a visitor must understand within five seconds;
+- the primary conversion goal;
+- usable raw visual material: products, process, machinery, spaces, people, textures, diagrams, maps, data, architecture, packaging, before/after proof.
 
-Do not invent a visual metaphor disconnected from the company.
+## Generate materially different concepts
 
-## Generate concepts
+For open-ended premium work, propose 3 directions.
 
-For ambitious projects, propose 3 materially different directions before implementation.
+They must differ on at least four of these axes:
+- hero topology
+- spatial grammar
+- typography regime
+- media strategy
+- navigation model
+- section rhythm
+- interaction grammar
+- motion grammar
+- conversion pattern
 
-Each concept should contain:
+Three colorways of the same wireframe are one concept, not three.
+
+Each direction contains:
 - concept name
-- one-sentence idea
-- visual metaphor
+- one-sentence thesis
+- business-rooted visual metaphor
 - hero behavior
-- scroll narrative
+- section/narrative logic
 - typography character
-- image/3D treatment
-- interaction language
+- media/3D treatment
+- interaction/motion language
 - CTA integration
+- mobile adaptation
 - technical intensity
-- mobile simplification
-- why it fits the client
+- why this direction could not belong unchanged to another company
 
-Avoid three cosmetic variants of the same layout.
+## Archetype avoidance
 
-## Concept quality filter
+Do not default to SaaS glow, generic luxury black/serif, beige beauty editorial, black/yellow industrial, floating 3D object, or bento-heavy agency aesthetics.
 
-Reject a concept if it:
-- could fit almost any SaaS company
-- depends on generic gradients/glow
-- is only a component-library mashup
-- requires heavy 3D without a narrative reason
-- hides the business proposition
-- sacrifices conversion clarity for novelty
-- cannot degrade gracefully on mobile
-- cannot be implemented within a reasonable performance budget
+If an archetype is useful, transform it through business-specific structure and semantics.
 
-## Narrative choreography
+## Narrative
 
-Treat the site as a sequence of states.
+A page may be chaptered, catalog-like, proof-led, process-led, utility-first, editorial, continuous, or deliberately conventional. Choose the form from the visitor's decision process.
 
-For scroll-led experiences, define chapters such as:
-1. reveal the world
-2. establish the product/problem
-3. transform or deconstruct
-4. explain proof/capability
-5. resolve into the offer
-6. land on a clear CTA
+For scroll-led work, every transition must answer what changed, why it changed, and what the visitor learned.
 
-Each transition should answer: what changed, why did it change, and what did the visitor learn?
+## Signature language
 
-## Visual motifs
+Prefer one repeatable motif rooted in the business over many unrelated tricks: machining paths, field lines, material layers, measurement marks, booking slots, routes, transformations, before/after masks, assembly logic, data traces, etc.
 
-Prefer motifs rooted in the business:
-- industrial: copper, machining paths, schematics, magnetic fields, tolerances
-- architecture: plans, material layers, light, structure
-- beauty: texture, skin/light, editorial crop, material tactility
-- automotive: speed, airflow, exploded parts, telemetry
-- SaaS: real product state, data flow, systems, collaboration
-- energy: field lines, grids, current, storage, transformation
+## Concept rejection
 
-Avoid decoration with no semantic connection.
-
-## Award-caliber principle
-
-Distinctiveness comes from a strong idea executed consistently.
-
-One signature interaction repeated as a language is stronger than ten unrelated effects.
+Reject directions that:
+- could fit almost any company;
+- rely on effects to appear original;
+- hide the offer;
+- are library-component mashups;
+- have no mobile strategy;
+- require unjustified heavy rendering;
+- use generic AI copy as concept material.
 
 ## Handoff
 
-When a concept is selected, produce a concise implementation brief for:
-- nxion-web-design
-- nxion-motion-director
-- nxion-webgpu-3d
-- nxion-component-sources
-- nxion-project-builder
-
-The brief should state what is essential to the concept and what is optional.
+Provide the selected direction as a compact implementation brief covering:
+- essential design-DNA choices
+- banned patterns
+- hero topology
+- section rhythm
+- typography/media system
+- signature motif
+- motion/3D role
+- component constraints
+- conversion behavior
+- mobile simplification/recomposition

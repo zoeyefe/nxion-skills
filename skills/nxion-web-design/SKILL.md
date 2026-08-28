@@ -1,88 +1,109 @@
 ---
 name: nxion-web-design
-description: Design intelligence for distinctive, production-grade websites and web apps. Use when creating, redesigning, beautifying, or reviewing a frontend for visual direction, brand fit, typography, spacing, responsive behavior, motion, conversion hierarchy, and anti-template quality.
+description: NXION V3 design intelligence for client-specific production websites and web apps. Use after the divergence gate to translate design DNA into typography, composition, surfaces, imagery, responsive behavior, conversion hierarchy and anti-template rules while preventing repeated NXION/AI landing-page patterns.
 ---
 
-# NXION Web Design
+# NXION Web Design V3
 
-Act as the design lead of a high-end web studio. Produce a coherent visual system specific to the client instead of assembling a generic component showcase.
+Design from the project's Divergence Contract, not from a house style.
 
-## Core objective
-
-The finished interface must feel custom-made for this business, audience, and conversion goal. Component libraries are raw materials, not the design.
+NXION should have a quality standard, not a reusable visual skin.
 
 ## Before coding
 
-Inspect the available project context before making visual decisions:
+Inspect business, audience, CTA, assets, brand colors, content, framework, styles, existing components, information architecture and mobile constraints.
 
-1. Business and industry
-2. Target audience
-3. Primary conversion goal
-4. Logo and brand assets
-5. Existing brand colors
-6. Existing content and photography
-7. Current framework and styling system
-8. Existing reusable components
-9. Required pages and information architecture
-10. Mobile constraints
+Then confirm the selected design-DNA axes and banned patterns.
 
-If an existing project is present, inspect its package manifest, global styles, Tailwind/theme configuration, fonts, assets, page structure, and reusable components before replacing anything.
+## Structural originality first
 
-## Choose a design intensity
+A design must remain client-specific when:
+- gradients are removed;
+- animation is disabled;
+- stock/generative imagery is replaced with gray boxes.
 
-Choose one mode deliberately.
+If the wireframe still looks interchangeable with unrelated client sites, redesign it.
 
-### SUBTLE
-Use for industrial, technical, repair, construction, local professional services, traditional B2B, and trust-heavy businesses. Use restrained motion, strong typography, clean grids, high legibility, minimal decorative effects, and trust/capability emphasis.
+## Hero topology rotation
 
-### MODERN
-Use for beauty, hospitality, architecture, agencies, premium local businesses, restaurants, lifestyle, and contemporary services. Use polished typography, selective asymmetry, refined imagery, tasteful interactions, controlled motion, and stronger art direction.
+Do not habitually build a centered headline + subtitle + two buttons + floating visual.
 
-### WOW
-Use for SaaS, technology, AI, startups, digital products, product launches, studios, portfolios, and NXION itself. Use a memorable hero concept, richer motion, interactive visual storytelling, expressive typography, unconventional but usable composition, and selective high-impact effects. WOW never means adding effects everywhere.
+Choose the hero form from content. Possible forms include editorial split, proof-first, image-led, object-stage, technical index, process snapshot, typographic field, service locator, product catalog entry, chapter opener, utility-first contact/quote, or a custom composition.
 
-## Establish the visual system
+## Section rhythm
 
-Define before implementation: aesthetic direction, type behavior, color tokens, surface treatment, border/radius language, spacing rhythm, image treatment, motion language, and primary CTA hierarchy.
+Avoid repeating identical rounded section shells and 3-card grids.
 
-Prefer a small coherent token system over ad-hoc values. Suggested spacing rhythm: 4, 8, 12, 16, 24, 32, 48, 64, 80, 96, 128.
+Use intentional variation in scale, density, alignment, media ratio and information form while maintaining one coherent visual grammar.
+
+A section should exist because it answers a visitor question, not because “premium sites have this section.”
+
+## Containers, cards and bento
+
+Cards are information containers, not a default aesthetic.
+
+Do not cardify content that can live as typography, rows, tables, diagrams, timelines, full-bleed media, lists, comparison bands or editorial spreads.
+
+Bento is permitted only when the information genuinely benefits from modular unequal grouping.
 
 ## Typography
 
-Typography should carry hierarchy before effects do. Use deliberate heading scale and line-height, controlled body line lengths, and minimal font families. Typography must reflect the brand rather than defaulting to the same fashionable AI-site combination.
+Typography carries identity and hierarchy before effects.
 
-## Layout
+Choose type behavior from brand character and content density. Avoid repeatedly reaching for the same trendy grotesk/serif pairing.
 
-Do not make every section a centered rectangle with three cards. Use composition intentionally: editorial alignment, asymmetry where appropriate, full-bleed imagery, split layouts, grids, layered elements, negative space, or dense information blocks when appropriate.
+Use deliberate scale, line length, wrapping and contrast. Technical/industrial sites may benefit from labels, units and mono accents; editorial businesses may use expressive reading rhythm; local service sites may require high clarity and phone/WhatsApp visibility.
 
-A typical marketing sequence may include navigation, hero, trust proof, value proposition, services/features, evidence/results, testimonials, FAQ, final CTA, and footer, but never force this template when another structure is stronger.
+## Color and surface
 
-## Color
+Derive color from real brand/material/context when possible. Do not make every “premium” site dark, glassy or gradient-heavy.
 
-Derive the palette from brand assets when possible. Normalize colors into project tokens such as background, foreground, surface, muted, primary, secondary, accent, border, success, warning, and error. Never preserve third-party default colors when they conflict with the project.
+Define a clear surface policy: flat, photographic, material, bordered, paper-like, metallic, near-zero-container, etc.
 
-## Motion
+## Media
 
-Motion must serve hierarchy, feedback, storytelling, or spatial understanding. Prefer transform and opacity and avoid layout-shifting animation. Avoid constant purposeless motion, competing animated backgrounds, overlong entrances, effects that block reading, and expensive effects on mobile. Honor reduced-motion preferences.
+Prefer real client/process/product/location material when available. Cropping, sequencing and framing should be intentionally designed.
+
+Do not create fake SaaS dashboards, meaningless 3D chrome objects, or decorative generated imagery simply to fill a hero.
+
+## Conversion
+
+Choose one primary action and make it structurally obvious: phone, WhatsApp, quote, booking, purchase, trial, portfolio, contact, etc.
+
+Conversion UI may itself become part of the design concept (for example, persistent call strip, quote configurator, service-area selector, booking rail).
+
+## Copy
+
+Reject AI-sounding filler and unsupported superlatives. Use concrete wording tied to services, process, equipment, location, response, guarantees, certifications or proof.
 
 ## Responsive design
 
-Mobile is a deliberate composition, not compressed desktop. Review navigation, heading wrapping, CTA priority, touch targets, section spacing, card stacking, media crops, horizontal overflow, animation cost, readability, and sticky/fixed elements.
+Mobile is recomposed. It may change hero crop, section order, interaction model, media ratio, sticky behavior, or amount of decorative content.
 
-## Conversion design
+Do not treat vertical card stacking as a complete mobile strategy.
 
-Determine one primary page action such as call, WhatsApp, quote request, booking, purchase, trial, contact, or portfolio view. The primary CTA must remain visually dominant.
+## Anti-template fingerprint
 
-## Anti-template and anti-AI rules
+Penalize combinations such as:
+- pill badge + centered H1 + gradient glow + dual CTA;
+- endless rounded cards;
+- repeated bento grids;
+- every section centered;
+- glass panels over abstract backgrounds;
+- same radius on every object;
+- fake dashboard/product mockups;
+- generic “trusted by” strips without real proof;
+- gradient final CTA blocks by default.
 
-Avoid defaulting to purple/blue gradients, glowing borders everywhere, excessive glassmorphism, excessive rounded cards, pill badges above every heading, generic bento grids, random blobs, fake dashboard mockups, identical centered heroes, meaningless animated backgrounds, generic copy such as "Transform your business", excessive empty space, or every section inside a rounded container.
+## Final test
 
-Take at least one justified visual decision specific to the client.
+Before completion ask:
+- Could this wireframe be reused for an unrelated client?
+- Did composition come before component selection?
+- Is there one coherent client-rooted motif?
+- Does the page vary rhythm without becoming chaotic?
+- Is the CTA obvious?
+- Is mobile intentionally composed?
+- Does the site still have identity with motion turned off?
 
-## Performance and accessibility
-
-Maintain semantic HTML, visible focus states, keyboard support, sufficient contrast, meaningful alt text, and appropriate ARIA where needed. Prefer CSS over JavaScript for simple visual behavior. Avoid unnecessary dependencies and client components. Optimize media and lazy-load expensive content.
-
-## Final review
-
-Before completion, ask whether the design could belong to a completely different company, whether it looks like a component-library demo, whether typography works without animation, whether there are too many cards/pills/gradients/rounded boxes, whether one visual language connects all sections, whether the CTA is obvious, whether mobile is intentional, whether imported components remain recognizable in default form, and whether dependencies/effects are justified. Revise failures before finishing.
+Revise any failure.

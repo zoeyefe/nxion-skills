@@ -1,35 +1,61 @@
-# NXION Skills
+# NXION Skills V3 — Divergence First
 
-A reusable creative-development skill system for Codex, Claude Code, Cursor, and other Agent Skills-compatible coding agents.
+A reusable creative-development system for Codex, Claude Code, Cursor, and other Agent Skills-compatible coding agents.
+
+V3 changes the operating model: **do not start from a preferred NXION look. Start by proving how this project will differ from generic AI sites, component-library demos, and previous NXION builds.**
+
+## Core rule
+
+Every project must establish a **Divergence Contract** before implementation.
+
+The contract defines a client-specific design DNA across independent axes such as:
+- hero topology
+- information architecture
+- spatial grammar
+- typography regime
+- color/surface physics
+- image/media treatment
+- navigation model
+- section rhythm
+- interaction grammar
+- motion behavior
+- 3D/GPU role
+- conversion pattern
+
+A project is not considered designed merely because its colors, copy, or hero image changed.
 
 ## Skills
 
 ### `nxion-project-builder`
-Main orchestrator for complete client websites and redesigns.
+Main V3 orchestrator. Runs discovery → divergence → concept → design → components → motion/3D → review.
+
+### `nxion-divergence-engine`
+New mandatory anti-repetition gate. Creates the Divergence Contract, detects template fingerprints, bans default patterns, and forces material structural difference.
 
 ### `nxion-creative-director`
-Generates client-specific concepts, visual metaphors, narratives, hero ideas, and experience directions before implementation.
+Builds brand-rooted creative concepts inside the selected divergence space.
 
 ### `nxion-web-design`
-Art direction, typography, layout, color, responsive design, conversion hierarchy, and anti-template rules.
+Translates the design DNA into typography, layout, surfaces, responsive composition, conversion hierarchy, and anti-template rules.
 
 ### `nxion-component-sources`
-Intelligent component selection from 21st.dev, React Bits, Aceternity UI, Magic UI, and shadcn/ui.
+Selects components only after composition is defined. Libraries are implementation material, never the source of the page structure.
 
 ### `nxion-motion-director`
-GSAP/ScrollTrigger, smooth scrolling, kinetic typography, pinned storytelling, timeline choreography, and reduced-motion strategy.
+Defines project-specific motion grammar, scroll choreography, and reduced-motion behavior.
 
 ### `nxion-webgpu-3d`
-WebGPU-first 3D using Three.js/R3F/TSL with WebGL and lightweight fallbacks, GPU compute/particles, optimized GLTF assets, and device-aware performance tiers.
+WebGPU-first 3D/GPU engineering with WebGL/2D fallbacks when 3D materially strengthens the concept.
 
 ### `nxion-awwwards-reviewer`
-Strict final quality gate for originality, art direction, motion, 3D, UX, accessibility, performance, mobile, and conversion clarity.
+Final quality gate with a V3 divergence score and template-fingerprint rejection.
 
-## Pipeline
+## V3 pipeline
 
 ```text
 nxion-project-builder
         |
+        +-- nxion-divergence-engine   <-- mandatory first creative gate
         +-- nxion-creative-director
         +-- nxion-web-design
         +-- nxion-component-sources
@@ -38,7 +64,43 @@ nxion-project-builder
         +-- nxion-awwwards-reviewer
 ```
 
-The system is concept-driven, not component-driven. Motion and 3D are optional tools, not mandatory decoration.
+## Divergence-first operating principles
+
+- Never pick a component before defining the section's purpose and composition.
+- Never reuse the same hero topology by habit.
+- Never force the standard hero → logos → cards → testimonials → FAQ sequence.
+- Do not solve originality with gradients, glow, glass, bento, blobs, or 3D alone.
+- Distinctiveness must exist in structure even with animations disabled.
+- At least five design-DNA axes must be intentionally decided for the client.
+- At least three structural decisions must differ from the obvious/default landing-page solution.
+- One signature motif or interaction may repeat as a language; unrelated effects may not.
+- Mobile is recomposed, not shrunk.
+- Advanced motion and WebGPU are optional, not prestige badges.
+- Real business content must remain legible and conversion-focused.
+
+## Copy rule — no AI voice
+
+NXION sites must not ship generic AI-written marketing language.
+
+Avoid phrases such as:
+- “Transform your business”
+- “Elevate your experience”
+- “Innovative solutions tailored to you”
+- “Where quality meets innovation”
+- “Unlock the power of…”
+- empty superlatives with no evidence
+
+Prefer concrete, company-specific language: what they do, where they do it, what equipment/process they use, what problems they solve, proof, response time, service area, warranty/certification, or measurable capability.
+
+## Approved component ecosystem
+
+- 21st.dev
+- React Bits
+- Aceternity UI
+- Magic UI
+- shadcn/ui
+
+The library source must not be recognizable in the final composition.
 
 ## Install globally
 
@@ -54,8 +116,6 @@ npx skills add zoeyefe/nxion-skills -g -a codex -a claude-code -s '*' -y
 
 ## Project-local install
 
-Run inside the project and omit `-g`:
-
 ```bash
 npx skills add zoeyefe/nxion-skills -a codex -a claude-code -s '*' -y
 ```
@@ -66,61 +126,12 @@ npx skills add zoeyefe/nxion-skills -a codex -a claude-code -s '*' -y
 npx skills update
 ```
 
-## Recommended prompts
-
-Complete premium redesign:
+## Recommended V3 prompt
 
 ```text
-Use nxion-project-builder. Redesign this project into a distinctive, production-ready premium website. Start from a client-specific creative concept, preserve working functionality, and use motion/3D only where they strengthen the concept.
+Use nxion-project-builder with the NXION V3 divergence-first workflow. Do not reuse your default landing-page composition. First build a Divergence Contract for this exact business, explicitly ban the obvious/template solution, then implement a production-ready site whose structure, typography, media treatment, interaction language, and section rhythm are client-specific. Do not use generic AI marketing copy. Run nxion-awwwards-reviewer before finishing.
 ```
-
-Experimental / showcase build:
-
-```text
-Use nxion-project-builder and aim for showcase-ready creative quality. Develop a strong concept first, create intentional scroll choreography, use WebGPU-first 3D only when meaningful, provide graceful fallbacks, and run nxion-awwwards-reviewer before finishing.
-```
-
-Concept exploration only:
-
-```text
-Use nxion-creative-director. Give me three materially different web experience concepts for this brand before any coding.
-```
-
-## Approved component ecosystem
-
-- 21st.dev
-- React Bits
-- Aceternity UI
-- Magic UI
-- shadcn/ui
-
-## 3D / motion ecosystem
-
-Typical tools include:
-- Three.js / WebGPURenderer
-- React Three Fiber
-- Drei
-- TSL / WGSL where justified
-- GLTF / GLB
-- Draco / Meshopt / KTX2
-- GSAP
-- ScrollTrigger
-- Lenis when useful
-
-Exact dependencies should be chosen per project rather than installed blindly.
-
-## Principles
-
-- Brand-specific concept before effects
-- WebGPU as progressive enhancement
-- WebGL / 2D / video fallback where needed
-- Mobile treated as a separate composition
-- `prefers-reduced-motion` respected
-- Real business content remains accessible outside canvas
-- No component-library showcase aesthetic
-- No generic AI landing-page clichés
-- Performance and accessibility are quality gates, not afterthoughts
 
 ## Version
 
-Current major version: **2.0.0**
+Current major version: **3.0.0**

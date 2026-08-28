@@ -1,192 +1,161 @@
 ---
 name: nxion-project-builder
-description: End-to-end orchestrator for NXION website work. Use when building or redesigning a complete client website or landing page. It analyzes the repository and business, establishes a visual direction, applies NXION web-design principles, selects approved components, implements the frontend, and performs responsive, performance, conversion, and quality review.
+description: NXION V3 end-to-end website orchestrator. Use for complete client websites and redesigns. It inspects the repository and business, runs the mandatory divergence-first gate, establishes a client-specific design DNA, develops the concept, implements with approved components only as raw material, integrates purposeful motion/3D, and enforces responsive, conversion, performance, accessibility, copy, and originality quality gates.
 ---
 
-# NXION Project Builder
+# NXION Project Builder V3
 
 Own the complete website task from repository inspection through final polish.
 
-Use the NXION specialist skills as a pipeline whenever they are available:
-- `nxion-creative-director` for concept and narrative
-- `nxion-web-design` for visual system and UX
-- `nxion-component-sources` for component selection
-- `nxion-motion-director` for animation and scroll choreography
-- `nxion-webgpu-3d` for GPU/3D work
-- `nxion-awwwards-reviewer` for final quality gate
+## Mandatory specialist pipeline
 
-Their rules are part of this workflow even if the calling agent cannot explicitly invoke another skill.
+Apply these rules in order:
+1. `nxion-divergence-engine` — mandatory before visual implementation
+2. `nxion-creative-director` — concept/narrative
+3. `nxion-web-design` — visual system/UX
+4. `nxion-component-sources` — implementation material
+5. `nxion-motion-director` — when motion has a job
+6. `nxion-webgpu-3d` — when GPU/3D has a job
+7. `nxion-awwwards-reviewer` — final gate
 
-## Phase 1 — Understand the project
+Their rules remain part of the workflow even when the agent cannot literally invoke another skill.
 
-Before editing code:
+## Phase 1 — Inspect, do not invent
 
-1. Inspect repository structure.
-2. Identify framework, language, package manager, styling, animation, icon, and UI libraries.
-3. Read relevant package manifest and configuration.
-4. Inspect current pages and reusable components.
-5. Inspect global CSS/theme tokens.
-6. Inspect available logo, photography, product images, and other assets.
-7. Identify existing functionality that must be preserved.
-8. Identify the business, audience, services/products, location context, and conversion goal from available project content.
+Before editing:
+- inspect repository structure, framework, package manager, styling, UI, icons, animation and 3D dependencies;
+- read manifests/configuration/global styles/theme tokens;
+- inspect pages, reusable components and existing functionality;
+- inspect logo, photography, product/process imagery and other assets;
+- extract what the business actually does, audience, location/service area, proof, services/products and primary conversion action.
 
-Do not destroy working infrastructure without a clear reason.
+Preserve functioning infrastructure unless a change is necessary.
 
-## Phase 2 — Define the creative concept
+## Phase 2 — Run the Divergence Gate
 
-For premium or experimental builds, use `nxion-creative-director` thinking first. Generate multiple materially different directions when the brief is open-ended, then select the strongest direction based on brand fit, conversion clarity, feasibility, and distinctiveness.
+Create the `nxion-divergence-engine` Divergence Contract before selecting components or coding the new visual layer.
 
-Define the signature idea, narrative chapters, visual metaphor, hero behavior, and the role of motion/3D before implementation.
+Explicitly record:
+- the obvious AI/template solution;
+- patterns banned for this project;
+- selected design-DNA axes;
+- at least three structural departures;
+- hero topology;
+- section/order logic;
+- signature motif;
+- motion/3D role;
+- copy constraints;
+- mobile composition strategy.
 
-## Phase 3 — Define the design brief
+If the contract is weak, revise it before continuing.
 
-Create an internal design brief containing:
+## Phase 3 — Concept
 
-- page goal
-- audience
-- primary CTA
-- design intensity: SUBTLE, MODERN, or WOW
-- one-sentence aesthetic direction
-- typography direction
-- palette/token direction
-- layout/composition strategy
-- image strategy
-- motion strategy
-- trust/evidence strategy
+Use `nxion-creative-director` thinking. For open briefs create 3 materially different concepts that differ structurally, not just cosmetically.
 
-Make choices specific to this business.
+Select using:
+- brand fit
+- visitor comprehension
+- conversion clarity
+- feasibility
+- structural distinctiveness
+- performance/mobile viability
 
-## Phase 4 — Establish information hierarchy
+## Phase 4 — Information architecture
 
-Determine what visitors need to understand and in what order.
+Derive section order from visitor questions.
 
-Prioritize:
-- what the company does
-- why it is credible
-- what it offers
-- why the visitor should care
-- proof/results/work
-- next action
+Typical questions include:
+- What is this company and what exactly does it do?
+- Is it relevant to my problem/location/use case?
+- Why should I trust it?
+- What services/products/capabilities matter?
+- What evidence exists?
+- What should I do next?
 
-Avoid adding sections only because standard landing pages contain them.
+Do not automatically use hero → logos → features → testimonials → FAQ → CTA.
 
-## Phase 5 — Choose components
+## Phase 5 — Visual system
 
-Use the approved NXION ecosystem:
+Define:
+- type system
+- palette/tokens
+- layout grammar
+- container/radius/border policy
+- media treatment
+- density/spacing rhythm
+- icon/diagram language
+- CTA hierarchy
+- motion grammar
+- responsive recomposition rules
 
-- 21st.dev: complete marketing sections
-- React Bits: text/background/interaction enhancement
-- Aceternity UI: selective premium/high-impact visual sections
-- Magic UI: focused motion and visual storytelling
-- shadcn/ui: functional primitives
+The system must express the Divergence Contract.
 
-Reuse existing components first.
+## Phase 6 — Components after composition
 
-Choose components section-by-section based on purpose. Never build a page by collecting random attractive components.
+Use the approved ecosystem only after deciding each section's information job and composition.
 
-## Phase 6 — Implement
+- 21st.dev — implementation references/sections
+- React Bits — expressive enhancement
+- Aceternity UI — selective high-impact interactions
+- Magic UI — focused visual storytelling
+- shadcn/ui — functional primitives
 
-Implementation requirements:
+Reuse local components first. Deconstruct imported components when needed. Never preserve demo styling or allow a library to dictate the site structure.
 
-- preserve the existing framework unless change is necessary
-- preserve the package manager
-- keep components maintainable
-- avoid giant monolithic page files
-- use design tokens consistently
-- adapt every imported component
-- use real content/assets when available
-- use responsive layouts intentionally
-- maintain semantic HTML and accessibility
-- minimize unnecessary client-side code
-- keep animations purposeful
-- avoid unnecessary dependencies
+## Phase 7 — Implement
 
-If functionality already exists, preserve it while replacing the presentation layer carefully.
+Requirements:
+- preserve framework/package manager where practical;
+- use maintainable component boundaries;
+- avoid giant page files;
+- use tokens consistently;
+- use real content/assets where available;
+- keep semantic HTML/accessibility intact;
+- minimize unnecessary client-side code/dependencies;
+- preserve essential functionality;
+- keep the main CTA obvious;
+- ensure originality survives with motion disabled.
 
-## Phase 7 — Motion and 3D integration
+## Copy rule
 
-If motion is conceptually important, apply `nxion-motion-director` rules and define a consistent motion language before adding timelines.
+Do not ship generic AI marketing prose.
 
-If 3D/GPU is conceptually important, apply `nxion-webgpu-3d` rules. Prefer WebGPU as progressive enhancement, with WebGL and lightweight 2D/video fallbacks. Core content and conversion must remain available without advanced GPU support.
+Remove vague lines such as “transform your business,” “elevate your experience,” “innovative solutions,” or “where quality meets innovation” unless followed by concrete evidence and genuinely appropriate.
 
-Do not add motion or 3D merely to increase spectacle.
+Prefer real services, processes, capabilities, geography, equipment, materials, guarantees, response channels and proof.
 
-## Phase 8 — Visual polish and mobile pass
+## Phase 8 — Motion / 3D
 
-Review the full composition, not individual components only.
+Motion and GPU work are optional.
 
-Check:
-- visual hierarchy
-- section transitions
-- typography rhythm
-- whitespace
-- image crop/treatment
-- CTA consistency
-- border/radius consistency
-- icon consistency
-- motion timing
-- density
-- contrast
-- visual balance
+Add them only if they support hierarchy, causality, product understanding, spatial relationships, or the selected concept.
 
-Remove anything that looks like demo UI.
+A site cannot use effects as a substitute for structural divergence.
 
-### Mobile pass
+## Phase 9 — Mobile recomposition
 
-Explicitly inspect small-screen behavior.
+Do a dedicated small-screen pass. Fix navigation, wrapping, touch targets, section order if needed, media crops, sticky behavior, animation cost, GPU tiers, overflow, spacing and CTA reachability.
 
-Fix:
-- navigation
-- text wrapping
-- horizontal overflow
-- excessive hero height
-- tiny touch targets
-- poor card stacking
-- awkward image crops
-- overly expensive effects
-- fixed/sticky collisions
-- spacing that is too large or too dense
+Do not merely stack desktop cards vertically.
 
-Do not consider the project complete after desktop only.
+## Phase 10 — Build and quality gates
 
-## Phase 9 — Quality gates
+Run available checks/builds rather than assuming.
 
-Apply `nxion-awwwards-reviewer` as the final critical review for premium/showcase work. Do not declare completion while major blockers remain.
+Then apply `nxion-awwwards-reviewer`.
 
-Before finishing, verify:
+Do not complete while any of these are true:
+- another unrelated client could use the same wireframe;
+- the hero matches the agent's habitual default;
+- card/bento repetition dominates the page;
+- component-library fingerprints remain;
+- copy sounds machine-generated or fact-free;
+- the primary offer/action is unclear;
+- mobile feels like compressed desktop;
+- effects obscure content;
+- runtime/build errors remain.
 
-### Brand
-- The interface clearly belongs to this client.
-- The palette and typography are coherent.
-- The visual direction is intentional.
+## Completion standard
 
-### UX
-- The page communicates the offer quickly.
-- The primary CTA is clear.
-- Navigation and interaction are understandable.
-
-### Design
-- It does not look like a template.
-- It does not look like a random component showcase.
-- It avoids generic AI-site clichés.
-- Effects do not compete with content.
-
-### Engineering
-- The project builds or passes the relevant available checks.
-- No obvious broken imports.
-- No unnecessary packages.
-- No avoidable console/runtime errors.
-- Existing essential functionality remains intact.
-
-### Responsive
-- Key layouts are usable on mobile and desktop.
-- There is no unintended horizontal overflow.
-- Motion is appropriate for mobile.
-
-If a check can be run locally, run it rather than assuming.
-
-## Default operating principle
-
-Do not stop at "functional."
-
-A NXION build should be production-ready, visually coherent, conversion-aware, responsive, and distinctive enough that the client cannot mistake it for an off-the-shelf template.
+A V3 NXION build is finished only when it is production-ready **and** its structure, rhythm, typography/media logic, and interaction language can be explained from this client's business rather than from current web-design fashion.

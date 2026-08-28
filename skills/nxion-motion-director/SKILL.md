@@ -1,127 +1,64 @@
 ---
 name: nxion-motion-director
-description: Motion design and scroll choreography for premium web experiences. Use when a project needs GSAP, ScrollTrigger, smooth scrolling, pinned storytelling, kinetic typography, section transitions, parallax, timeline choreography, or motion-system review.
+description: NXION V3 motion design and scroll choreography for premium web experiences. Use after the Divergence Contract when motion is justified; create a project-specific motion grammar rather than reusing the same reveal, parallax, pinning and kinetic-type recipes across client sites.
 ---
 
-# NXION Motion Director
+# NXION Motion Director V3
 
-Design motion as a system. Animation must explain hierarchy, causality, state, or spatial relationships.
+Motion is a design language, not a quality badge.
+
+Read the Divergence Contract first. The motion grammar must support the selected spatial/interaction concept and should differ when the underlying concept differs.
+
+## Choose a motion grammar
+
+Define one dominant character such as:
+- near-static/direct
+- mechanical/precise
+- editorial wipe/reveal
+- elastic/tactile
+- cinematic/spatial
+- data/trace based
+- object/state transformation
+
+Do not automatically combine fade-up + stagger + parallax + smooth scroll on every site.
 
 ## Preferred toolkit
 
 Use the smallest appropriate stack:
 - CSS transitions/animations for simple UI motion
 - GSAP for complex timelines
-- ScrollTrigger for scroll-linked choreography
-- Lenis only when smooth scrolling materially improves the experience
-- native View Transitions where appropriate
-- FLIP techniques for spatial continuity
+- ScrollTrigger for justified scroll-linked choreography
+- Lenis only when it materially improves the experience
+- View Transitions / FLIP where appropriate
 
-Do not add multiple animation libraries for overlapping responsibilities.
+Avoid overlapping libraries.
 
-## Motion language
+## Purpose test
 
-Define:
-- entrance behavior
-- exit behavior
-- duration scale
-- easing family
-- stagger rhythm
-- scroll relationship
-- hover/tap feedback
-- section transition language
+Every animation should communicate hierarchy, causality, state, spatial relationship, feedback or narrative progression.
 
-Keep repeated motion behavior consistent across the site.
+Remove ornamental motion that exists only to make the site feel “premium.”
 
-## Scroll choreography
+## Scroll
 
-For immersive pages, map the experience into scroll chapters before coding.
+Map immersive pages into meaningful states before coding. Pin only when temporal sequencing helps comprehension. Never create hostile scroll hijacking.
 
-Possible techniques:
-- scrubbed timelines
-- pinned sections
-- camera/object synchronization
-- masked reveals
-- kinetic typography
-- horizontal narrative tracks
-- parallax depth
-- velocity-responsive motion
-- progress-based transforms
+## Text
 
-Do not use pinning simply because it looks premium. Pin only when the content benefits from temporal sequencing.
-
-## Timing
-
-Favor crisp, intentional movement.
-- micro feedback: fast
-- content transitions: moderate
-- cinematic transitions: slower only when justified
-
-Avoid long animations that delay access to content.
-
-## Text motion
-
-Text is content first.
-
-Good:
-- line/word reveal supporting hierarchy
-- controlled type transitions
-- emphasis tied to narrative state
-
-Bad:
-- every heading splitting into characters
-- continuous distortion
-- unreadable kinetic type
-- animation that prevents selection or accessibility
-
-## Smooth scrolling
-
-If Lenis or similar is used:
-- preserve expected navigation behavior
-- ensure anchor links work
-- synchronize with ScrollTrigger correctly
-- avoid breaking keyboard input, forms, dialogs, and accessibility
-- disable or simplify when reduced motion is requested
-
-Never create hostile scroll hijacking.
+Text remains readable/selectable content. Avoid making every heading character-split or continuously distorted.
 
 ## Reduced motion
 
-Respect `prefers-reduced-motion`.
-
-Reduced mode should:
-- remove large camera moves
-- remove aggressive parallax
-- avoid scrubbed text that impairs reading
-- replace cinematic transitions with direct state changes
-- preserve all content and functionality
+Honor `prefers-reduced-motion`; preserve all information/functionality while removing large camera moves, aggressive parallax and scrubbed reading dependencies.
 
 ## Mobile
 
-Mobile motion should be intentionally simplified.
-- reduce particle counts
-- reduce parallax amplitude
-- avoid long pinned sequences when viewport height is unstable
-- account for browser chrome changes
-- prioritize touch responsiveness and readability
+Simplify intentionally: less pinning, lower particle/parallax intensity, stable viewport behavior, responsive touch feedback and no delayed CTA access.
 
 ## Performance
 
-Prefer transforms and opacity.
-Avoid frequent layout reads/writes.
-Batch DOM work.
-Do not animate expensive properties when avoidable.
-Use will-change sparingly.
-Clean up observers, timelines, and listeners.
+Prefer transforms/opacity, avoid layout thrashing, clean observers/timelines/listeners, pause offscreen work and use `will-change` sparingly.
 
-## Final motion review
+## Divergence check
 
-Check:
-- Does motion communicate something?
-- Does the page remain understandable with animation disabled?
-- Are there competing animations in the same viewport?
-- Is scroll input still responsive?
-- Does mobile remain stable?
-- Is the CTA ever delayed or obscured by choreography?
-
-If motion is merely ornamental noise, remove it.
+Before finishing ask: if the same motion recipe could be pasted unchanged onto the last five client sites, redesign the motion language or simplify it.

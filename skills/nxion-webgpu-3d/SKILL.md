@@ -1,168 +1,68 @@
 ---
 name: nxion-webgpu-3d
-description: WebGPU-first 3D and GPU visual engineering for premium websites. Use when a project needs Three.js WebGPURenderer, React Three Fiber, TSL/WGSL, GPU particles, compute shaders, GLTF scenes, procedural visuals, post-processing, Gaussian splats, or scroll-linked 3D with graceful WebGL/2D fallbacks.
+description: NXION V3 WebGPU-first 3D/GPU engineering for premium websites. Use only when the Divergence Contract gives 3D a semantic role; build explanatory, product, simulation or narrative GPU experiences with WebGL/2D fallbacks and reject the repeated generic floating-3D-object hero pattern.
 ---
 
-# NXION WebGPU 3D
+# NXION WebGPU 3D V3
 
-Build 3D only when it strengthens the concept, product understanding, or emotional impact.
+3D must emerge from the concept, not from a desire to signal “premium.”
+
+## V3 anti-pattern
+
+Do not default to a dark hero with a shiny object floating/rotating in the center.
+
+If the 3D can be swapped for an unrelated chrome orb without changing the meaning, it has failed.
 
 ## Rendering strategy
 
-Use progressive enhancement:
+Progressive enhancement:
+1. WebGPU when supported and technically justified
+2. WebGL-compatible/simpler path
+3. lightweight 2D/image/video/no-canvas fallback
 
-1. WebGPU path when supported and justified
-2. WebGL-compatible path or simpler renderer
-3. lightweight 2D, image, or video fallback
+Core business content and conversion must remain available without GPU support.
 
-Never make core business content depend on advanced GPU support.
+## Valid semantic roles
 
-## Preferred ecosystem
+Prefer 3D for:
+- product inspection
+- exploded assembly/process explanation
+- spatial/architectural understanding
+- material/field simulation
+- machinery/system relationships
+- meaningful data or particle simulation
+- narrative transformation rooted in the business
 
-Consider:
-- Three.js
-- Three.js WebGPURenderer
-- TSL / node materials
-- React Three Fiber
-- Drei
-- GLTF / GLB
-- Draco compression
-- Meshopt
-- KTX2/Basis texture compression
-- instancing
-- GPU particles
-- compute shaders
-- post-processing
-- custom WGSL only when TSL/node systems are insufficient
+Atmospheric 3D is allowed only when it strongly supports the art direction and performance budget.
 
-Preserve the existing stack when possible.
+## Ecosystem
 
-## WebGPU philosophy
+Consider Three.js/WebGPURenderer, R3F, Drei, TSL/node materials, GLTF/GLB, Draco, Meshopt, KTX2/Basis, instancing, GPU particles/compute, post-processing and WGSL only when justified.
 
-WebGPU is not a badge.
+Preserve the existing stack when practical.
 
-Use it when it provides a meaningful advantage:
-- high particle counts
-- compute-driven simulation
-- procedural fields
-- advanced material systems
-- large instanced scenes
-- GPU-based transformations
-- richer post effects with acceptable cost
+## Scene contract
 
-For a simple rotating product model, a simpler path may be better.
+Before implementation define narrative role, camera/object states, scroll/input mapping, material/lighting language, fallback visual and performance tiers.
 
-## Scene design
+Synchronize DOM and scene storytelling. Map scroll to semantic states, not arbitrary rotation.
 
-Before implementation define:
-- narrative role of the scene
-- camera states
-- object states
-- scroll/input mapping
-- lighting approach
-- material language
-- fallback visual
-- performance tiers
+## Asset/performance discipline
 
-Avoid free-floating 3D objects with no relationship to the layout.
+Optimize geometry/textures/materials, use instancing/merging, preload only critical assets, reduce pixel ratio/particles/shadows/post on mobile, pause offscreen work and never ship source-quality assets blindly.
 
-## Scroll-linked 3D
-
-Map scroll progress to semantic scene states, not arbitrary rotation.
-
-Example:
-- establish object
-- reveal structure
-- isolate a feature
-- transform/deconstruct
-- resolve/reassemble
-- transition into CTA
-
-Keep camera and DOM storytelling synchronized.
-
-## Asset discipline
-
-Optimize 3D assets:
-- remove hidden geometry
-- reduce polygon count where invisible
-- compress geometry
-- compress textures
-- avoid oversized maps
-- use correct texture color spaces
-- reuse materials
-- merge or instance repeated meshes
-- preload only critical assets
-
-Avoid shipping source-quality Blender assets directly to the browser.
-
-## Performance tiers
-
-Design at least these tiers for ambitious scenes:
-
-### ULTRA
-WebGPU, full scene, richer compute/post effects.
-
-### BALANCED
-WebGPU or WebGL, lower particle density, reduced post-processing, lower-resolution assets where needed.
-
-### SAFE
-Static imagery, lightweight video, simplified canvas, or no 3D.
-
-Select a tier using capability and performance signals rather than user-agent guessing alone.
-
-## Mobile strategy
-
-Do not assume desktop scene settings work on phones.
-
-On mobile:
-- simplify geometry
-- reduce pixel ratio
-- reduce particles
-- simplify shadows
-- reduce post-processing
-- pause when offscreen
-- consider replacing the full scene with a prerendered fallback
-
-## Loading
-
-Do not block the whole page on a heavy 3D scene.
-
-Provide:
-- immediate HTML content
-- graceful scene loading
-- visually stable placeholder
-- progressive asset loading where appropriate
-
-## Accessibility
-
-3D is supplemental unless the product itself requires it.
-
-Ensure:
-- content exists in accessible DOM form
-- reduced-motion path is usable
-- keyboard users are not trapped
-- contrast/readability is not dependent on the canvas
+Use capability/performance signals for ULTRA / BALANCED / SAFE tiers.
 
 ## Reliability
 
-Handle:
-- WebGPU unavailable
-- adapter/device creation failure
-- context/device loss
-- asset load failure
-- reduced-motion preference
-- low-memory/low-power conditions
+Handle unsupported WebGPU, adapter/device failure, context/device loss, asset failure, reduced motion and low-power conditions without blanking the page.
 
-A GPU failure must not produce a blank page.
-
-## Final 3D review
+## Final divergence check
 
 Ask:
-- Would the concept lose meaning if the 3D were removed?
-- Is that loss worth the implementation cost?
-- Does the 3D help the visitor understand or feel something?
-- Is the fallback still premium?
-- Does the scene meet the performance budget?
-- Is WebGPU being used for a real technical reason?
+- Is this 3D uniquely connected to the client/product/process?
+- Would a generic floating object accomplish the same thing?
+- Does it improve understanding or emotional impact enough to justify cost?
+- Is the fallback still premium and coherent?
 
-If not, simplify.
+If not, remove or simplify it.
